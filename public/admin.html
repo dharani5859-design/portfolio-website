@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Admin Feedback</title>
+
+</head>
+
+<body>
+
+<h2>Feedback Responses</h2>
+
+<div id="feedbackList"></div>
+
+<script>
+
+fetch("/admin-feedback")
+
+.then(res=>res.json())
+
+.then(data=>{
+
+let html="";
+
+data.forEach(f=>{
+
+html += "<p><b>"+f.name+"</b>: "+f.message+"</p><hr>";
+
+});
+
+document.getElementById("feedbackList").innerHTML=html;
+
+});
+
+</script>
+
+</body>
+</html>

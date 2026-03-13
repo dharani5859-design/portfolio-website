@@ -1,0 +1,20 @@
+{
+    "name": "DHARANI S",
+    "tagline": "Masters of Computer Application💻✨",
+    "about": "I am a MCA student who enjoys building creative and simple web applications. I love learning new technologies and improving my skills every day.",
+    "skills": ["HTML", "CSS", "JAVA", "UI/UX"],
+    "projects": [
+      {
+        "title": "Personal Portfolio",
+        "description": "A responsive website to showcase my skills and projects."
+      },
+      {
+        "title": "BLINK COMMUNICATION: Unlocking voice through movement",
+        "description": "Ability to interact with this real world for Locked-in Syndrome people."
+      }
+    ],
+    "contact": {
+      "email": "dharu5859@gmail.com",
+      "phone": "9620242483"
+    }
+  }
