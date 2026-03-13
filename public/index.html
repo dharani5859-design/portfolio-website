@@ -1,191 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
 <meta charset="UTF-8">
 <title>Dharani Portfolio</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
 <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- INTRO PAGE -->
-
-<div id="intro-slide" class="intro-slide">
-    <h1>Hi, I'm Dharani 🌸</h1>
-    <p>Welcome to My Portfolio</p>
-    <button onclick="enterPortfolio()">Enter Portfolio</button>
-</div>
-
-<!-- MAIN PAGE -->
-
-<div id="main-content" style="display:none;">
-
-<div class="background-blur"></div>
-<div class="background-overlay"></div>
-
-<div class="container">
-
-<img src="images/myphoto.jpg" class="profile-pic">
-
 <h1>DHARANI S</h1>
 <h3>MCA Student</h3>
 
-<!-- TABS -->
+<h2>About</h2>
+<p>I am an MCA student passionate about web development.</p>
 
-<div class="tabs">
+<h2>Skills</h2>
+<p>HTML, CSS, JavaScript, Java</p>
 
-<button class="tab-btn active" onclick="showSection('about',this)">
-<i class="fas fa-user"></i> About
-</button>
+<h2>Projects</h2>
+<p>Portfolio Website</p>
 
-<button class="tab-btn" onclick="showSection('skills',this)">
-<i class="fas fa-code"></i> Skills
-</button>
+<h2>Education</h2>
+<p>MCA - Kumaraguru College of Technology</p>
 
-<button class="tab-btn" onclick="showSection('projects',this)">
-<i class="fas fa-folder-open"></i> Projects
-</button>
+<h2>Resume</h2>
+<a href="resume.jpg" target="_blank">View Resume</a>
 
-<button class="tab-btn" onclick="showSection('education',this)">
-<i class="fas fa-graduation-cap"></i> Education
-</button>
+<h2>Feedback</h2>
 
-<button class="tab-btn" onclick="showSection('resume',this)">
-<i class="fas fa-file"></i> Resume
-</button>
+<form id="feedbackForm">
 
-<button class="tab-btn" onclick="showSection('feedback',this)">
-<i class="fas fa-comment"></i> Feedback
-</button>
+<input id="feedbackName" placeholder="Your Name" required>
 
-</div>
+<input id="email" type="email" placeholder="Your Email" required>
 
-<!-- ABOUT -->
+<textarea id="message" placeholder="Your Feedback" required></textarea>
 
-<div id="about" class="content-section show">
+<button type="submit">Submit</button>
 
-<p>
-I am an MCA student passionate about technology and creativity. 
-I enjoy designing user-friendly websites and learning new tools 
-that help me build meaningful digital experiences.
-</p>
+</form>
 
-</div>
-
-<!-- SKILLS -->
-
-<div id="skills" class="content-section">
-
-<span class="skill-item">HTML</span>
-<span class="skill-item">CSS</span>
-<span class="skill-item">JavaScript</span>
-<span class="skill-item">Java</span>
-<span class="skill-item">UI/UX</span>
-
-</div>
-
-<!-- PROJECTS -->
-
-<div id="projects" class="content-section">
-
-<div class="card">
-<h4>Portfolio Website</h4>
-<p></p>A Portfolio Website is a personal website created to present an individual’s profile, skills, projects, and contact information in an organized way. It acts as an online platform where others can learn about the person’s background, technical abilities, and work.
-
-This project is developed using HTML, CSS, JavaScript, and Node.js. The frontend is designed to create a clean and responsive interface, while Node.js is used on the server side to manage data and handle requests. The website helps demonstrate web development skills and provides a professional online presence.
-
-</div>
-
-<div class="card">
-<h4>Blink Communication</h4>
-<p>Blink Communication is a project designed to help people who are unable to speak or move but can communicate through blinking. The system detects blinking patterns and converts them into simple messages or signals.
-
-    This project aims to support individuals with severe physical disabilities by giving them a simple way to express their needs and communicate with others. It focuses on improving accessibility and providing a basic communication method using eye movements.</p>
-</div>
-
-</div>
-
-<!-- EDUCATION -->
-
-<div id="education" class="content-section">
-
-<div class="edu-card">
-<h4>MCA</h4>
-<p>Kumaraguru College of Technology</p>
-<p>2025 – 2027</p>
-</div>
-
-<div class="edu-card">
-<h4>B.Sc Information Technology</h4>
-<p>Sri Krishna Adithya College of Arts and Science</p>
-<p>2022 – 2025</p>
-</div>
-
-</div>
-
-<!-- RESUME -->
-
-<div id="resume" class="content-section">
-
-<p>You can view my resume below:</p>
-
-<a href="resume.jpg" target="_blank" class="resume-btn">
-<i class="fas fa-file-image"></i> View My Resume
-</a>
-
-</div>
-
-<!-- FEEDBACK -->
-
-<div id="feedback" class="content-section">
-
-    <form id="feedbackForm">
-
-        <input id="feedbackName" placeholder="Your Name" required>
-        
-        <textarea id="message" placeholder="Your Feedback" required></textarea>
-        
-        <button type="submit">Submit Feedback</button>
-        
-        <p id="response"></p>
-        
-        </form>
-
-</div>
-
-<!-- CONTACT -->
-
-<div class="contact-section">
-
-<h2>Contact Me</h2>
-
-<p>Email: dharu5859@gmail.com</p>
-
-<div class="social-links">
-
-<a href="https://linkedin.com">
-<i class="fab fa-linkedin"></i>
-</a>
-
-<a href="https://instagram.com">
-<i class="fab fa-instagram"></i>
-</a>
-
-<a href="mailto:dharu5859@gmail.com">
-<i class="fas fa-envelope"></i>
-</a>
-
-</div>
-
-</div>
-
-</div>
-</div>
+<p id="response"></p>
 
 <script src="script.js"></script>
 
